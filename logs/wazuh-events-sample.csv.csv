@@ -1,0 +1,1272 @@
+timestamp,agent.name,rule.description,rule.level,rule.id
+"Dec 1, 2026 @ 21:24:31.934",Wazuh-okta,Windows Defender: Antimalware platform is running and in a healthy state,3,62128
+"Dec 1, 2026 @ 21:12:34.773",Wazuh-okta,File added to the system.,5,554
+"Dec 1, 2026 @ 21:12:34.773",Wazuh-okta,File deleted.,7,553
+"Dec 1, 2026 @ 21:12:34.727",Wazuh-okta,File added to the system.,5,554
+"Dec 1, 2026 @ 20:49:11.936",Wazuh-okta,Integrity checksum changed.,7,550
+"Dec 1, 2026 @ 20:49:11.711",Wazuh-okta,File added to the system.,5,554
+"Dec 1, 2026 @ 20:49:11.660",Wazuh-okta,File deleted.,7,553
+"Dec 1, 2026 @ 20:49:11.646",Wazuh-okta,File added to the system.,5,554
+"Dec 1, 2026 @ 20:49:11.593",Wazuh-okta,File deleted.,7,553
+"Dec 1, 2026 @ 20:49:11.577",Wazuh-okta,File added to the system.,5,554
+"Dec 1, 2026 @ 20:46:37.278",wazuh-server,Listened ports status (netstat) changed (new port opened or closed).,7,533
+"Dec 1, 2026 @ 20:41:42.066",Wazuh-okta,Software protection service scheduled successfully.,3,60642
+"Dec 1, 2026 @ 20:41:41.974",Wazuh-okta,Software protection service scheduled successfully.,3,60642
+"Dec 1, 2026 @ 20:41:41.804",Wazuh-okta,Software protection service scheduled successfully.,3,60642
+"Dec 1, 2026 @ 20:41:41.573",Wazuh-okta,SessionEnv was unavailable to handle a notification event.,5,60775
+"Dec 1, 2026 @ 20:41:41.511",Wazuh-okta,SessionEnv was unavailable to handle a critical notification event.,7,60776
+"Dec 1, 2026 @ 20:41:41.403",Wazuh-okta,SessionEnv was unavailable to handle a notification event.,5,60775
+"Dec 1, 2026 @ 20:41:41.341",Wazuh-okta,WSearch was unavailable to handle a notification event.,5,60775
+"Dec 1, 2026 @ 20:41:23.624",Wazuh-okta,Name resolution for the name wpad timed out,5,61109
+"Dec 1, 2026 @ 20:41:23.516",Wazuh-okta,Windows System error event,5,61102
+"Dec 1, 2026 @ 20:41:23.348",Wazuh-okta,Service startup type was changed,3,61104
+"Dec 1, 2026 @ 20:41:23.194",Wazuh-okta,Service startup type was changed,3,61104
+"Dec 1, 2026 @ 20:41:22.960",Wazuh-okta,Windows System error event,5,61102
+"Dec 1, 2026 @ 20:41:17.391",Wazuh-okta,Special privileges assigned to new logon.,3,67028
+"Dec 1, 2026 @ 20:41:17.376",Wazuh-okta,Windows Workstation Logon Success,3,60118
+"Dec 1, 2026 @ 20:41:17.361",Wazuh-okta,Windows Workstation Logon Success,3,60118
+"Dec 1, 2026 @ 20:41:17.084",Wazuh-okta,Non service account logged off.,3,67023
+"Dec 1, 2026 @ 20:41:17.068",Wazuh-okta,Non service account logged off.,3,67023
+"Dec 1, 2026 @ 20:41:17.022",Wazuh-okta,Non service account logged off.,3,67023
+"Dec 1, 2026 @ 20:41:16.607",Wazuh-okta,Windows User Logoff,3,60137
+"Dec 1, 2026 @ 20:41:16.561",Wazuh-okta,Special privileges assigned to new logon.,3,67028
+"Dec 1, 2026 @ 20:41:16.546",Wazuh-okta,Special privileges assigned to new logon.,3,67028
+"Dec 1, 2026 @ 20:41:16.531",Wazuh-okta,Non network or service local logon.,3,67022
+"Dec 1, 2026 @ 20:41:16.515",Wazuh-okta,Non network or service local logon.,3,67022
+"Dec 1, 2026 @ 20:41:16.484",Wazuh-okta,Non network or service local logon.,3,67022
+"Dec 1, 2026 @ 20:41:15.985",Wazuh-okta,File added to the system.,5,554
+"Dec 1, 2026 @ 20:41:15.526",Wazuh-okta,File deleted.,7,553
+"Dec 1, 2026 @ 20:41:15.435",Wazuh-okta,File added to the system.,5,554
+"Dec 1, 2026 @ 20:41:14.818",Wazuh-okta,Windows Defender: Antimalware platform is running and in a healthy state,3,62128
+"Dec 1, 2026 @ 20:41:14.806",Wazuh-okta,Windows Defender: Antimalware platform is running and in a healthy state,3,62128
+"Dec 1, 2026 @ 20:40:37.163",wazuh-server,Listened ports status (netstat) changed (new port opened or closed).,7,533
+"Dec 1, 2026 @ 15:28:02.807",Wazuh-okta,Executable file dropped in folder commonly used by malware,15,92213
+"Dec 1, 2026 @ 15:27:50.816",Wazuh-okta,Executable file dropped in folder commonly used by malware,15,92213
+"Dec 1, 2026 @ 15:24:53.467",Wazuh-okta,Application Compatibility Database launched,12,92058
+"Dec 1, 2026 @ 15:24:30.740",Wazuh-okta,Name resolution for the name 240.194.178.103.in-addr.arpa. timed out,5,61109
+"Dec 1, 2026 @ 15:22:23.876",Wazuh-okta,Discovery activity executed,3,92031
+"Dec 1, 2026 @ 15:22:23.845",Wazuh-okta,Discovery activity executed,3,92031
+"Dec 1, 2026 @ 15:22:23.845",Wazuh-okta,Discovery activity executed,3,92031
+"Dec 1, 2026 @ 15:22:23.814",Wazuh-okta,Discovery activity executed,3,92031
+"Dec 1, 2026 @ 15:22:22.536",Wazuh-okta,C:\\Windows\\SysWOW64\\WindowsPowerShell\\v1.0\\powershell.exe created a new scripting file under Windows Temp or User data folder,9,92201
+"Dec 1, 2026 @ 15:22:22.490",Wazuh-okta,C:\\Windows\\SysWOW64\\WindowsPowerShell\\v1.0\\powershell.exe created a new scripting file under Windows Temp or User data folder,9,92201
+"Dec 1, 2026 @ 15:22:21.043",Wazuh-okta,C:\\Windows\\SysWOW64\\SecEdit.exe binary in a suspicious location launched by C:\\Windows\\SysWOW64\\WindowsPowerShell\\v1.0\\powershell.exe,4,92066
+"Dec 1, 2026 @ 15:22:21.026",Wazuh-okta,C:\\Windows\\SysWOW64\\WindowsPowerShell\\v1.0\\powershell.exe created a new scripting file under Windows Temp or User data folder,9,92201
+"Dec 1, 2026 @ 15:22:21.010",Wazuh-okta,Powershell was used to delete files or directories,3,92021
+"Dec 1, 2026 @ 15:22:19.389",Wazuh-okta,C:\\Windows\\SysWOW64\\WindowsPowerShell\\v1.0\\powershell.exe created a new scripting file under Windows Temp or User data folder,9,92201
+"Dec 1, 2026 @ 15:22:19.389",Wazuh-okta,C:\\Windows\\SysWOW64\\SecEdit.exe binary in a suspicious location launched by C:\\Windows\\SysWOW64\\WindowsPowerShell\\v1.0\\powershell.exe,4,92066
+"Dec 1, 2026 @ 15:22:19.359",Wazuh-okta,Powershell was used to delete files or directories,3,92021
+"Dec 1, 2026 @ 15:22:17.568",Wazuh-okta,C:\\Windows\\SysWOW64\\SecEdit.exe binary in a suspicious location launched by C:\\Windows\\SysWOW64\\WindowsPowerShell\\v1.0\\powershell.exe,4,92066
+"Dec 1, 2026 @ 15:22:17.568",Wazuh-okta,C:\\Windows\\SysWOW64\\WindowsPowerShell\\v1.0\\powershell.exe created a new scripting file under Windows Temp or User data folder,9,92201
+"Dec 1, 2026 @ 15:22:17.537",Wazuh-okta,Powershell was used to delete files or directories,3,92021
+"Dec 1, 2026 @ 15:22:16.087",Wazuh-okta,C:\\Windows\\SysWOW64\\WindowsPowerShell\\v1.0\\powershell.exe created a new scripting file under Windows Temp or User data folder,9,92201
+"Dec 1, 2026 @ 15:22:16.087",Wazuh-okta,C:\\Windows\\SysWOW64\\SecEdit.exe binary in a suspicious location launched by C:\\Windows\\SysWOW64\\WindowsPowerShell\\v1.0\\powershell.exe,4,92066
+"Dec 1, 2026 @ 15:22:16.061",Wazuh-okta,Powershell was used to delete files or directories,3,92021
+"Dec 1, 2026 @ 15:22:14.390",Wazuh-okta,C:\\Windows\\SysWOW64\\SecEdit.exe binary in a suspicious location launched by C:\\Windows\\SysWOW64\\WindowsPowerShell\\v1.0\\powershell.exe,4,92066
+"Dec 1, 2026 @ 15:22:14.360",Wazuh-okta,C:\\Windows\\SysWOW64\\WindowsPowerShell\\v1.0\\powershell.exe created a new scripting file under Windows Temp or User data folder,9,92201
+"Dec 1, 2026 @ 15:22:14.344",Wazuh-okta,Powershell was used to delete files or directories,3,92021
+"Dec 1, 2026 @ 15:22:12.940",Wazuh-okta,C:\\Windows\\SysWOW64\\SecEdit.exe binary in a suspicious location launched by C:\\Windows\\SysWOW64\\WindowsPowerShell\\v1.0\\powershell.exe,4,92066
+"Dec 1, 2026 @ 15:22:12.939",Wazuh-okta,C:\\Windows\\SysWOW64\\WindowsPowerShell\\v1.0\\powershell.exe created a new scripting file under Windows Temp or User data folder,9,92201
+"Dec 1, 2026 @ 15:22:12.908",Wazuh-okta,Powershell was used to delete files or directories,3,92021
+"Dec 1, 2026 @ 15:22:11.814",Wazuh-okta,C:\\Windows\\SysWOW64\\SecEdit.exe binary in a suspicious location launched by C:\\Windows\\SysWOW64\\WindowsPowerShell\\v1.0\\powershell.exe,4,92066
+"Dec 1, 2026 @ 15:22:11.814",Wazuh-okta,C:\\Windows\\SysWOW64\\WindowsPowerShell\\v1.0\\powershell.exe created a new scripting file under Windows Temp or User data folder,9,92201
+"Dec 1, 2026 @ 15:22:11.783",Wazuh-okta,Powershell was used to delete files or directories,3,92021
+"Dec 1, 2026 @ 15:22:10.194",Wazuh-okta,C:\\Windows\\SysWOW64\\SecEdit.exe binary in a suspicious location launched by C:\\Windows\\SysWOW64\\WindowsPowerShell\\v1.0\\powershell.exe,4,92066
+"Dec 1, 2026 @ 15:22:10.164",Wazuh-okta,Executable file dropped in folder commonly used by malware,15,92213
+"Dec 1, 2026 @ 15:22:08.910",Wazuh-okta,C:\\Windows\\SysWOW64\\WindowsPowerShell\\v1.0\\powershell.exe created a new scripting file under Windows Temp or User data folder,9,92201
+"Dec 1, 2026 @ 15:22:08.908",Wazuh-okta,Powershell was used to delete files or directories,3,92021
+"Dec 1, 2026 @ 15:22:08.907",Wazuh-okta,Executable file dropped in folder commonly used by malware,15,92213
+"Dec 1, 2026 @ 15:22:08.907",Wazuh-okta,Powershell process spawned powershell instance,4,92027
+"Dec 1, 2026 @ 15:22:08.550",Wazuh-okta,Wazuh agent started.,3,503
+"Dec 1, 2026 @ 15:22:07.878",Wazuh-okta,Wazuh agent stopped.,3,506
+"Dec 1, 2026 @ 15:20:04.478",Wazuh-okta,Discovery activity executed,3,92031
+"Dec 1, 2026 @ 15:20:04.478",Wazuh-okta,Discovery activity executed,3,92031
+"Dec 1, 2026 @ 15:20:04.475",Wazuh-okta,Discovery activity executed,3,92031
+"Dec 1, 2026 @ 15:20:04.475",Wazuh-okta,Discovery activity executed,3,92031
+"Dec 1, 2026 @ 15:20:04.471",Wazuh-okta,C:\\Windows\\SysWOW64\\WindowsPowerShell\\v1.0\\powershell.exe created a new scripting file under Windows Temp or User data folder,9,92201
+"Dec 1, 2026 @ 15:20:03.638",Wazuh-okta,C:\\Windows\\SysWOW64\\WindowsPowerShell\\v1.0\\powershell.exe created a new scripting file under Windows Temp or User data folder,9,92201
+"Dec 1, 2026 @ 15:20:03.469",Wazuh-okta,C:\\Windows\\SysWOW64\\SecEdit.exe binary in a suspicious location launched by C:\\Windows\\SysWOW64\\WindowsPowerShell\\v1.0\\powershell.exe,4,92066
+"Dec 1, 2026 @ 15:20:03.438",Wazuh-okta,C:\\Windows\\SysWOW64\\WindowsPowerShell\\v1.0\\powershell.exe created a new scripting file under Windows Temp or User data folder,9,92201
+"Dec 1, 2026 @ 15:20:03.423",Wazuh-okta,Powershell was used to delete files or directories,3,92021
+"Dec 1, 2026 @ 15:20:03.407",Wazuh-okta,C:\\Windows\\SysWOW64\\SecEdit.exe binary in a suspicious location launched by C:\\Windows\\SysWOW64\\WindowsPowerShell\\v1.0\\powershell.exe,4,92066
+"Dec 1, 2026 @ 15:20:03.378",Wazuh-okta,C:\\Windows\\SysWOW64\\WindowsPowerShell\\v1.0\\powershell.exe created a new scripting file under Windows Temp or User data folder,9,92201
+"Dec 1, 2026 @ 15:20:03.362",Wazuh-okta,Powershell was used to delete files or directories,3,92021
+"Dec 1, 2026 @ 15:20:03.345",Wazuh-okta,C:\\Windows\\SysWOW64\\SecEdit.exe binary in a suspicious location launched by C:\\Windows\\SysWOW64\\WindowsPowerShell\\v1.0\\powershell.exe,4,92066
+"Dec 1, 2026 @ 15:20:03.332",Wazuh-okta,C:\\Windows\\SysWOW64\\WindowsPowerShell\\v1.0\\powershell.exe created a new scripting file under Windows Temp or User data folder,9,92201
+"Dec 1, 2026 @ 15:20:03.331",Wazuh-okta,Powershell was used to delete files or directories,3,92021
+"Dec 1, 2026 @ 15:20:03.315",Wazuh-okta,C:\\Windows\\SysWOW64\\SecEdit.exe binary in a suspicious location launched by C:\\Windows\\SysWOW64\\WindowsPowerShell\\v1.0\\powershell.exe,4,92066
+"Dec 1, 2026 @ 15:20:03.299",Wazuh-okta,C:\\Windows\\SysWOW64\\WindowsPowerShell\\v1.0\\powershell.exe created a new scripting file under Windows Temp or User data folder,9,92201
+"Dec 1, 2026 @ 15:20:03.284",Wazuh-okta,Powershell was used to delete files or directories,3,92021
+"Dec 1, 2026 @ 15:20:03.268",Wazuh-okta,C:\\Windows\\SysWOW64\\SecEdit.exe binary in a suspicious location launched by C:\\Windows\\SysWOW64\\WindowsPowerShell\\v1.0\\powershell.exe,4,92066
+"Dec 1, 2026 @ 15:20:03.253",Wazuh-okta,C:\\Windows\\SysWOW64\\WindowsPowerShell\\v1.0\\powershell.exe created a new scripting file under Windows Temp or User data folder,9,92201
+"Dec 1, 2026 @ 15:20:03.237",Wazuh-okta,Powershell was used to delete files or directories,3,92021
+"Dec 1, 2026 @ 15:20:03.222",Wazuh-okta,C:\\Windows\\SysWOW64\\SecEdit.exe binary in a suspicious location launched by C:\\Windows\\SysWOW64\\WindowsPowerShell\\v1.0\\powershell.exe,4,92066
+"Dec 1, 2026 @ 15:20:03.206",Wazuh-okta,C:\\Windows\\SysWOW64\\WindowsPowerShell\\v1.0\\powershell.exe created a new scripting file under Windows Temp or User data folder,9,92201
+"Dec 1, 2026 @ 15:20:03.191",Wazuh-okta,Powershell was used to delete files or directories,3,92021
+"Dec 1, 2026 @ 15:20:03.176",Wazuh-okta,C:\\Windows\\SysWOW64\\SecEdit.exe binary in a suspicious location launched by C:\\Windows\\SysWOW64\\WindowsPowerShell\\v1.0\\powershell.exe,4,92066
+"Dec 1, 2026 @ 15:20:03.171",Wazuh-okta,C:\\Windows\\SysWOW64\\WindowsPowerShell\\v1.0\\powershell.exe created a new scripting file under Windows Temp or User data folder,9,92201
+"Dec 1, 2026 @ 15:20:03.170",Wazuh-okta,Powershell was used to delete files or directories,3,92021
+"Dec 1, 2026 @ 15:20:03.169",Wazuh-okta,C:\\Windows\\SysWOW64\\SecEdit.exe binary in a suspicious location launched by C:\\Windows\\SysWOW64\\WindowsPowerShell\\v1.0\\powershell.exe,4,92066
+"Dec 1, 2026 @ 15:20:03.165",Wazuh-okta,C:\\Windows\\SysWOW64\\WindowsPowerShell\\v1.0\\powershell.exe created a new scripting file under Windows Temp or User data folder,9,92201
+"Dec 1, 2026 @ 15:20:03.161",Wazuh-okta,Powershell was used to delete files or directories,3,92021
+"Dec 1, 2026 @ 15:20:02.131",Wazuh-okta,Wazuh agent started.,3,503
+"Dec 1, 2026 @ 15:19:50.621",Wazuh-okta,Wazuh agent stopped.,3,506
+"Dec 1, 2026 @ 15:19:49.827",Wazuh-okta,Active response: restart-wazuh.exe - add,3,657
+"Dec 1, 2026 @ 15:17:49.966",Wazuh-okta,Windows System error event,5,61102
+"Dec 1, 2026 @ 15:17:41.791",Wazuh-okta,New Windows Service Created,5,61138
+"Dec 1, 2026 @ 15:17:41.788",Wazuh-okta,New Windows Service Created,5,61138
+"Dec 1, 2026 @ 14:58:58.780",Wazuh-okta,The audit log was cleared,5,63103
+"Dec 1, 2026 @ 14:53:47.870",Wazuh-okta,Administrators Group Changed,12,60154
+"Dec 1, 2026 @ 14:51:18.369",Wazuh-okta,Users Group Changed,5,60170
+"Dec 1, 2026 @ 14:51:18.363",Wazuh-okta,User account changed,8,60110
+"Dec 1, 2026 @ 14:51:18.359",Wazuh-okta,User account enabled or created,8,60109
+"Dec 1, 2026 @ 14:51:18.356",Wazuh-okta,User account enabled or created,8,60109
+"Dec 1, 2026 @ 14:51:18.350",Wazuh-okta,Domain Users Group Changed,5,60160
+"Dec 1, 2026 @ 14:44:34.588",Wazuh-okta,Windows Defender: Antimalware platform is running and in a healthy state,3,62128
+"Dec 1, 2026 @ 14:35:43.443",Wazuh-okta,Software protection service scheduled successfully.,3,60642
+"Dec 1, 2026 @ 14:29:01.245",Wazuh-okta,Service startup type was changed,3,61104
+"Dec 1, 2026 @ 14:26:56.121",Wazuh-okta,Service startup type was changed,3,61104
+"Dec 1, 2026 @ 14:19:20.428",wazuh-server,Listened ports status (netstat) changed (new port opened or closed).,7,533
+"Dec 1, 2026 @ 14:15:21.076",Wazuh-okta,Registry Key Entry Deleted.,5,597
+"Dec 1, 2026 @ 14:15:21.076",Wazuh-okta,Registry Key Entry Deleted.,5,597
+"Dec 1, 2026 @ 14:15:21.031",Wazuh-okta,Registry Key Entry Deleted.,5,597
+"Dec 1, 2026 @ 14:15:21.017",Wazuh-okta,Registry Key Entry Deleted.,5,597
+"Dec 1, 2026 @ 14:15:21.001",Wazuh-okta,Registry Key Entry Deleted.,5,597
+"Dec 1, 2026 @ 14:15:20.986",Wazuh-okta,Registry Key Entry Deleted.,5,597
+"Dec 1, 2026 @ 14:15:20.970",Wazuh-okta,Registry Key Entry Deleted.,5,597
+"Dec 1, 2026 @ 14:15:20.956",Wazuh-okta,Registry Key Entry Deleted.,5,597
+"Dec 1, 2026 @ 14:15:20.956",Wazuh-okta,Registry Key Entry Deleted.,5,597
+"Dec 1, 2026 @ 14:15:20.940",Wazuh-okta,Registry Key Entry Deleted.,5,597
+"Dec 1, 2026 @ 14:15:20.932",Wazuh-okta,Registry Key Entry Deleted.,5,597
+"Dec 1, 2026 @ 14:15:20.932",Wazuh-okta,Registry Key Entry Deleted.,5,597
+"Dec 1, 2026 @ 14:15:20.931",Wazuh-okta,Registry Key Entry Deleted.,5,597
+"Dec 1, 2026 @ 14:15:20.931",Wazuh-okta,Registry Key Entry Deleted.,5,597
+"Dec 1, 2026 @ 14:15:20.882",Wazuh-okta,Registry Key Entry Deleted.,5,597
+"Dec 1, 2026 @ 14:15:20.881",Wazuh-okta,Registry Key Entry Deleted.,5,597
+"Dec 1, 2026 @ 14:15:20.864",Wazuh-okta,Registry Key Entry Deleted.,5,597
+"Dec 1, 2026 @ 14:15:20.864",Wazuh-okta,Registry Key Entry Deleted.,5,597
+"Dec 1, 2026 @ 14:15:20.864",Wazuh-okta,Registry Key Entry Deleted.,5,597
+"Dec 1, 2026 @ 14:15:20.800",Wazuh-okta,Registry Key Entry Deleted.,5,597
+"Dec 1, 2026 @ 14:15:20.784",Wazuh-okta,Registry Key Entry Deleted.,5,597
+"Dec 1, 2026 @ 14:15:20.770",Wazuh-okta,Registry Key Entry Deleted.,5,597
+"Dec 1, 2026 @ 14:15:20.770",Wazuh-okta,Registry Key Entry Deleted.,5,597
+"Dec 1, 2026 @ 14:15:20.770",Wazuh-okta,Registry Key Entry Deleted.,5,597
+"Dec 1, 2026 @ 14:15:20.739",Wazuh-okta,Registry Key Entry Deleted.,5,597
+"Dec 1, 2026 @ 14:15:20.723",Wazuh-okta,Registry Key Entry Deleted.,5,597
+"Dec 1, 2026 @ 14:15:20.708",Wazuh-okta,Registry Key Entry Deleted.,5,597
+"Dec 1, 2026 @ 14:15:20.692",Wazuh-okta,Registry Key Entry Deleted.,5,597
+"Dec 1, 2026 @ 14:15:20.678",Wazuh-okta,Registry Key Entry Deleted.,5,597
+"Dec 1, 2026 @ 14:15:20.662",Wazuh-okta,Registry Key Entry Deleted.,5,597
+"Dec 1, 2026 @ 14:15:20.662",Wazuh-okta,Registry Key Entry Deleted.,5,597
+"Dec 1, 2026 @ 14:15:20.662",Wazuh-okta,Registry Key Entry Deleted.,5,597
+"Dec 1, 2026 @ 14:15:20.615",Wazuh-okta,Registry Key Entry Deleted.,5,597
+"Dec 1, 2026 @ 14:15:20.599",Wazuh-okta,Registry Key Entry Deleted.,5,597
+"Dec 1, 2026 @ 14:15:20.583",Wazuh-okta,Registry Key Entry Deleted.,5,597
+"Dec 1, 2026 @ 14:15:20.567",Wazuh-okta,Registry Key Entry Deleted.,5,597
+"Dec 1, 2026 @ 14:15:20.552",Wazuh-okta,Registry Key Entry Deleted.,5,597
+"Dec 1, 2026 @ 14:15:20.506",Wazuh-okta,Registry Key Entry Deleted.,5,597
+"Dec 1, 2026 @ 14:15:20.491",Wazuh-okta,Registry Key Entry Deleted.,5,597
+"Dec 1, 2026 @ 14:15:20.459",Wazuh-okta,Registry Key Entry Deleted.,5,597
+"Dec 1, 2026 @ 14:15:20.444",Wazuh-okta,Registry Key Entry Deleted.,5,597
+"Dec 1, 2026 @ 14:15:20.428",Wazuh-okta,Registry Key Entry Deleted.,5,597
+"Dec 1, 2026 @ 14:15:20.413",Wazuh-okta,Registry Key Entry Deleted.,5,597
+"Dec 1, 2026 @ 14:15:20.398",Wazuh-okta,Registry Key Entry Deleted.,5,597
+"Dec 1, 2026 @ 14:15:20.382",Wazuh-okta,Registry Key Entry Deleted.,5,597
+"Dec 1, 2026 @ 14:15:20.368",Wazuh-okta,Registry Key Entry Deleted.,5,597
+"Dec 1, 2026 @ 14:15:20.357",Wazuh-okta,Registry Key Entry Deleted.,5,597
+"Dec 1, 2026 @ 14:15:20.337",Wazuh-okta,Registry Key Entry Deleted.,5,597
+"Dec 1, 2026 @ 14:15:20.321",Wazuh-okta,Registry Key Entry Deleted.,5,597
+"Dec 1, 2026 @ 14:15:20.308",Wazuh-okta,Registry Key Entry Deleted.,5,597
+"Dec 1, 2026 @ 14:15:20.307",Wazuh-okta,Registry Key Entry Deleted.,5,597
+"Dec 1, 2026 @ 14:15:20.307",Wazuh-okta,Registry Key Entry Deleted.,5,597
+"Dec 1, 2026 @ 14:15:20.307",Wazuh-okta,Registry Key Entry Deleted.,5,597
+"Dec 1, 2026 @ 14:15:20.259",Wazuh-okta,Registry Key Entry Deleted.,5,597
+"Dec 1, 2026 @ 14:15:20.244",Wazuh-okta,Registry Key Entry Deleted.,5,597
+"Dec 1, 2026 @ 14:15:20.229",Wazuh-okta,Registry Key Entry Deleted.,5,597
+"Dec 1, 2026 @ 14:15:20.213",Wazuh-okta,Registry Key Entry Deleted.,5,597
+"Dec 1, 2026 @ 14:15:20.198",Wazuh-okta,Registry Key Entry Deleted.,5,597
+"Dec 1, 2026 @ 14:15:20.182",Wazuh-okta,Registry Key Entry Deleted.,5,597
+"Dec 1, 2026 @ 14:15:20.166",Wazuh-okta,Registry Key Entry Deleted.,5,597
+"Dec 1, 2026 @ 14:15:20.151",Wazuh-okta,Registry Key Entry Deleted.,5,597
+"Dec 1, 2026 @ 14:15:20.126",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:20.105",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:20.090",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:20.074",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:20.058",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:20.043",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:20.027",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:20.011",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:19.981",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:19.965",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:19.950",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:19.934",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:19.919",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:19.904",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:19.889",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:19.874",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:19.858",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:19.843",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:19.829",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:19.812",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:19.797",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:19.781",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:19.778",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:19.777",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:19.777",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:19.734",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:19.595",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:19.579",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:19.564",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:19.548",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:19.533",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:19.518",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:19.503",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:19.488",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:19.472",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:19.456",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:19.440",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:19.425",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:19.410",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:19.395",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:19.379",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:19.368",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:19.366",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:19.332",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:19.317",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:19.301",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:19.286",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:19.271",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:19.255",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:19.241",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:19.224",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:19.217",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:19.214",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:19.207",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:19.162",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:19.147",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:19.132",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:19.116",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:19.101",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:19.085",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:19.070",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:19.055",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:19.040",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:19.024",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:19.008",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:18.993",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:18.978",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:18.965",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:18.962",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:18.947",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:18.932",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:18.916",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:18.901",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:18.886",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:18.870",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:18.855",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:18.746",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:18.731",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:18.715",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:18.700",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:18.685",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:18.669",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:18.653",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:18.638",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:18.622",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:18.607",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:18.592",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:18.577",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:18.560",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:18.545",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:18.530",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:18.514",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:18.499",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:18.483",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:18.468",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:18.452",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:18.436",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:18.422",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:18.406",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:18.390",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:18.375",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:18.363",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:18.343",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:18.328",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:18.313",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:18.297",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:18.281",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:18.267",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:18.251",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:18.236",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:18.220",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:18.204",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:18.189",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:18.174",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:18.159",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:18.143",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:18.127",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:18.112",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:18.097",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:18.080",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:18.065",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:18.049",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:18.034",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:18.018",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:18.002",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:17.987",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:17.817",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:17.801",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:17.786",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:17.786",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:17.770",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:17.755",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:17.739",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:17.723",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:17.708",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:17.692",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:17.677",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:17.662",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:17.646",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:17.631",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:17.615",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:17.600",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:17.585",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:17.569",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:17.554",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:17.538",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:17.523",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:17.507",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:17.492",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:17.478",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:17.462",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:17.446",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:17.430",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:17.415",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:17.399",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:17.384",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:17.369",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:17.359",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:17.341",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:17.322",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:17.307",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:17.292",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:17.276",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:17.263",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:17.246",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:17.230",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:17.216",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:17.200",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:17.184",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:17.168",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:17.153",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:17.138",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:17.121",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:17.106",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:17.091",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:17.078",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:16.936",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:16.921",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:16.905",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:16.890",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:16.875",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:16.859",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:16.843",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:16.828",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:16.812",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:16.797",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:16.782",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:16.766",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:16.751",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:16.736",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:16.720",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:16.705",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:16.689",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:16.674",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:16.658",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:16.643",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:16.633",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:16.629",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:16.627",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:16.623",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:16.618",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:16.618",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:16.618",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:16.520",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:16.504",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:16.489",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:16.473",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:16.458",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:16.441",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:16.427",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:16.410",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:16.395",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:16.380",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:16.365",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:16.349",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:16.334",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:16.319",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:16.304",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:16.288",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:16.272",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:16.257",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:16.242",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:16.226",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:16.210",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:16.207",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:16.207",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:16.011",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:15.996",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:15.981",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:15.965",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:15.950",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:15.934",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:15.918",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:15.902",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:15.888",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:15.873",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:15.856",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:15.841",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:15.826",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:15.810",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:15.796",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:15.781",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:15.781",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:15.765",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:15.749",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:15.734",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:15.719",Wazuh-okta,Registry Value Entry Deleted.,5,751
+"Dec 1, 2026 @ 14:15:15.502",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:15.486",Wazuh-okta,Registry Key Integrity Checksum Changed,5,594
+"Dec 1, 2026 @ 14:15:15.471",Wazuh-okta,Registry Key Integrity Checksum Changed,5,594
+"Dec 1, 2026 @ 14:15:15.456",Wazuh-okta,Registry Key Entry Added to the System,5,598
+"Dec 1, 2026 @ 14:15:15.440",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:15.409",Wazuh-okta,Registry Key Entry Added to the System,5,598
+"Dec 1, 2026 @ 14:15:15.394",Wazuh-okta,Registry Key Entry Added to the System,5,598
+"Dec 1, 2026 @ 14:15:15.378",Wazuh-okta,Registry Key Entry Added to the System,5,598
+"Dec 1, 2026 @ 14:15:15.363",Wazuh-okta,Registry Key Integrity Checksum Changed,5,594
+"Dec 1, 2026 @ 14:15:15.363",Wazuh-okta,Registry Key Integrity Checksum Changed,5,594
+"Dec 1, 2026 @ 14:15:15.270",Wazuh-okta,Registry Key Integrity Checksum Changed,5,594
+"Dec 1, 2026 @ 14:15:15.223",Wazuh-okta,Registry Key Integrity Checksum Changed,5,594
+"Dec 1, 2026 @ 14:15:15.193",Wazuh-okta,Registry Key Integrity Checksum Changed,5,594
+"Dec 1, 2026 @ 14:15:15.146",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:15.130",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:15.115",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:15.099",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:15.084",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:15.069",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:15.053",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:15.038",Wazuh-okta,Registry Key Entry Added to the System,5,598
+"Dec 1, 2026 @ 14:15:15.023",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:15.007",Wazuh-okta,Registry Key Entry Added to the System,5,598
+"Dec 1, 2026 @ 14:15:14.987",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:14.945",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:14.934",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:14.926",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:14.926",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:14.883",Wazuh-okta,Registry Key Integrity Checksum Changed,5,594
+"Dec 1, 2026 @ 14:15:14.683",Wazuh-okta,Registry Key Integrity Checksum Changed,5,594
+"Dec 1, 2026 @ 14:15:14.606",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:14.590",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:14.575",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:14.560",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:14.544",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:14.530",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:14.514",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:14.498",Wazuh-okta,Registry Key Entry Added to the System,5,598
+"Dec 1, 2026 @ 14:15:14.483",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:14.467",Wazuh-okta,Registry Key Entry Added to the System,5,598
+"Dec 1, 2026 @ 14:15:14.438",Wazuh-okta,Registry Key Integrity Checksum Changed,5,594
+"Dec 1, 2026 @ 14:15:14.375",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:14.359",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:14.357",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:14.356",Wazuh-okta,Registry Key Integrity Checksum Changed,5,594
+"Dec 1, 2026 @ 14:15:14.315",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:14.298",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:14.283",Wazuh-okta,Registry Key Integrity Checksum Changed,5,594
+"Dec 1, 2026 @ 14:15:14.268",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:14.268",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:14.267",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:14.222",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:14.206",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:14.191",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:14.175",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:14.175",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:14.175",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:14.128",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:14.113",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:14.097",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:14.083",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:14.083",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:14.083",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:14.038",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:14.034",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:14.032",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:14.031",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:14.029",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:14.024",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:13.943",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:13.943",Wazuh-okta,Registry Key Integrity Checksum Changed,5,594
+"Dec 1, 2026 @ 14:15:13.943",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:13.913",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:13.896",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:13.880",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:13.866",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:13.850",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:13.847",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:13.846",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:13.649",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:13.635",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:13.634",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:13.634",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:13.618",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:13.572",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:13.556",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:13.556",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:13.556",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:13.510",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:13.494",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:13.478",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:13.463",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:13.447",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:13.432",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:13.432",Wazuh-okta,Registry Key Integrity Checksum Changed,5,594
+"Dec 1, 2026 @ 14:15:13.432",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:13.386",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:13.370",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:13.356",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:13.356",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:13.356",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:13.309",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:13.294",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:13.279",Wazuh-okta,Registry Key Integrity Checksum Changed,5,594
+"Dec 1, 2026 @ 14:15:13.264",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:13.264",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:13.264",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:13.219",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:13.202",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:13.197",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:13.197",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:13.155",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:13.140",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:13.125",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:13.125",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:13.125",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:13.079",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:13.063",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:13.049",Wazuh-okta,Registry Key Integrity Checksum Changed,5,594
+"Dec 1, 2026 @ 14:15:13.033",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:13.033",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:13.033",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:12.987",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:12.972",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:12.957",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:12.941",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:12.926",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:12.910",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:12.894",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:12.787",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:12.771",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:12.767",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:12.767",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:12.725",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:12.710",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:12.706",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:12.706",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:12.663",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:12.648",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:12.647",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:12.647",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:12.602",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:12.586",Wazuh-okta,Registry Key Integrity Checksum Changed,5,594
+"Dec 1, 2026 @ 14:15:12.571",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:12.556",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:12.556",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:12.556",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:12.509",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:12.494",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:12.478",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:12.478",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:12.478",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:12.431",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:12.416",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:12.401",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:12.401",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:12.401",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:12.355",Wazuh-okta,Registry Key Integrity Checksum Changed,5,594
+"Dec 1, 2026 @ 14:15:12.344",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:12.343",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:12.343",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:12.294",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:12.277",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:12.262",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:12.247",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:12.247",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:12.247",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:12.200",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:12.185",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:12.169",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:12.167",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:12.167",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:12.124",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:12.109",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:12.093",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:12.093",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:12.093",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:12.046",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:12.031",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:11.894",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:11.847",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:11.834",Wazuh-okta,Registry Key Integrity Checksum Changed,5,594
+"Dec 1, 2026 @ 14:15:11.817",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:11.816",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:11.816",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:11.777",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:11.760",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:11.758",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:11.755",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:11.735",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:11.693",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:11.693",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:11.693",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:11.647",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:11.630",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:11.615",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:11.600",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:11.596",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:11.596",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:11.553",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:11.538",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:11.523",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:11.523",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:11.522",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:11.476",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:11.461",Wazuh-okta,Registry Key Integrity Checksum Changed,5,594
+"Dec 1, 2026 @ 14:15:11.446",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:11.446",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:11.445",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:11.398",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:11.383",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:11.368",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:11.353",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:11.337",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:11.322",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:11.321",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:11.321",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:11.275",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:11.260",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:11.245",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:11.245",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:11.245",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:11.199",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:11.183",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:11.168",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:11.168",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:11.168",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:11.122",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:11.105",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:10.935",Wazuh-okta,Registry Key Integrity Checksum Changed,5,594
+"Dec 1, 2026 @ 14:15:10.920",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:10.904",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:10.904",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:10.904",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:10.858",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:10.843",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:10.827",Wazuh-okta,Registry Key Integrity Checksum Changed,5,594
+"Dec 1, 2026 @ 14:15:10.812",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:10.796",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:10.796",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:10.796",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:10.760",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:10.757",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:10.757",Wazuh-okta,Registry Key Integrity Checksum Changed,5,594
+"Dec 1, 2026 @ 14:15:10.712",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:10.704",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:10.704",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:10.680",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:10.669",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:10.665",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:10.655",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:10.632",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:10.629",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:10.623",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:10.621",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:10.611",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:10.606",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:10.502",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:10.486",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:10.471",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:10.471",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:10.470",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:10.424",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:10.408",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:10.393",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:10.393",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:10.392",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:10.347",Wazuh-okta,Registry Key Integrity Checksum Changed,5,594
+"Dec 1, 2026 @ 14:15:10.331",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:10.328",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:10.328",Wazuh-okta,Registry Key Integrity Checksum Changed,5,594
+"Dec 1, 2026 @ 14:15:10.284",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:10.269",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:10.253",Wazuh-okta,Registry Key Integrity Checksum Changed,5,594
+"Dec 1, 2026 @ 14:15:10.240",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:10.239",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:10.239",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:10.191",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:10.176",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:10.106",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:10.099",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:10.093",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:10.092",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:10.088",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:10.044",Wazuh-okta,Registry Key Integrity Checksum Changed,5,594
+"Dec 1, 2026 @ 14:15:10.038",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:10.036",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:10.036",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:10.002",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:09.820",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:09.799",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:09.794",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:09.772",Wazuh-okta,Registry Key Entry Added to the System,5,598
+"Dec 1, 2026 @ 14:15:09.772",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:09.726",Wazuh-okta,Registry Key Entry Added to the System,5,598
+"Dec 1, 2026 @ 14:15:09.712",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:09.691",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:09.687",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:09.686",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:09.644",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:09.583",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:09.557",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:09.541",Wazuh-okta,Registry Key Entry Added to the System,5,598
+"Dec 1, 2026 @ 14:15:09.526",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:09.510",Wazuh-okta,Registry Key Entry Added to the System,5,598
+"Dec 1, 2026 @ 14:15:09.479",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:09.464",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:09.449",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:09.433",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:09.418",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:09.403",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:09.389",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:09.375",Wazuh-okta,Registry Key Entry Added to the System,5,598
+"Dec 1, 2026 @ 14:15:09.356",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:09.341",Wazuh-okta,Registry Key Entry Added to the System,5,598
+"Dec 1, 2026 @ 14:15:09.303",Wazuh-okta,Registry Key Integrity Checksum Changed,5,594
+"Dec 1, 2026 @ 14:15:09.221",Wazuh-okta,Registry Key Integrity Checksum Changed,5,594
+"Dec 1, 2026 @ 14:15:09.205",Wazuh-okta,Registry Key Integrity Checksum Changed,5,594
+"Dec 1, 2026 @ 14:15:09.173",Wazuh-okta,Registry Key Integrity Checksum Changed,5,594
+"Dec 1, 2026 @ 14:15:09.156",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:09.141",Wazuh-okta,Registry Key Integrity Checksum Changed,5,594
+"Dec 1, 2026 @ 14:15:09.110",Wazuh-okta,Registry Key Integrity Checksum Changed,5,594
+"Dec 1, 2026 @ 14:15:09.106",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:09.064",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:09.048",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:09.033",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:09.017",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:09.002",Wazuh-okta,Registry Key Integrity Checksum Changed,5,594
+"Dec 1, 2026 @ 14:15:08.987",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:08.942",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:08.925",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:08.817",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:08.803",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:08.786",Wazuh-okta,Registry Key Integrity Checksum Changed,5,594
+"Dec 1, 2026 @ 14:15:08.779",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:08.741",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:08.741",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:08.740",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:08.694",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:08.678",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:08.664",Wazuh-okta,Registry Key Integrity Checksum Changed,5,594
+"Dec 1, 2026 @ 14:15:08.604",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:08.600",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:08.548",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:08.532",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:08.532",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:08.531",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:08.515",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:08.494",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:08.463",Wazuh-okta,Registry Key Integrity Checksum Changed,5,594
+"Dec 1, 2026 @ 14:15:08.433",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:08.417",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:08.402",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:08.370",Wazuh-okta,Registry Key Integrity Checksum Changed,5,594
+"Dec 1, 2026 @ 14:15:08.355",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:08.339",Wazuh-okta,Registry Key Integrity Checksum Changed,5,594
+"Dec 1, 2026 @ 14:15:08.324",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:08.308",Wazuh-okta,Registry Key Integrity Checksum Changed,5,594
+"Dec 1, 2026 @ 14:15:08.216",Wazuh-okta,Registry Key Integrity Checksum Changed,5,594
+"Dec 1, 2026 @ 14:15:08.092",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:08.077",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:08.062",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:08.047",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:08.042",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:08.040",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:08.035",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:08.027",Wazuh-okta,Registry Key Entry Added to the System,5,598
+"Dec 1, 2026 @ 14:15:08.026",Wazuh-okta,Registry Key Entry Added to the System,5,598
+"Dec 1, 2026 @ 14:15:08.017",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:08.005",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:08.000",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:07.990",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:07.984",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:07.979",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:07.968",Wazuh-okta,Registry Key Entry Added to the System,5,598
+"Dec 1, 2026 @ 14:15:07.953",Wazuh-okta,Registry Key Entry Added to the System,5,598
+"Dec 1, 2026 @ 14:15:07.937",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:07.930",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:07.908",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:07.753",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:07.739",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:07.723",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:07.707",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:07.692",Wazuh-okta,Registry Key Entry Added to the System,5,598
+"Dec 1, 2026 @ 14:15:07.677",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:07.661",Wazuh-okta,Registry Key Entry Added to the System,5,598
+"Dec 1, 2026 @ 14:15:07.632",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:07.615",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:07.600",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:07.586",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:07.573",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:07.572",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:07.558",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:07.556",Wazuh-okta,Registry Key Entry Added to the System,5,598
+"Dec 1, 2026 @ 14:15:07.539",Wazuh-okta,Registry Key Entry Added to the System,5,598
+"Dec 1, 2026 @ 14:15:07.525",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:07.508",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:07.493",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:07.478",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:07.462",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:07.446",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:07.431",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:07.415",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:07.400",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:07.385",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:07.369",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:07.354",Wazuh-okta,Registry Key Entry Added to the System,5,598
+"Dec 1, 2026 @ 14:15:07.339",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:07.323",Wazuh-okta,Registry Key Entry Added to the System,5,598
+"Dec 1, 2026 @ 14:15:07.292",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:07.284",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:07.280",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:07.265",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:07.255",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:07.248",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:07.243",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:07.241",Wazuh-okta,Registry Key Entry Added to the System,5,598
+"Dec 1, 2026 @ 14:15:07.241",Wazuh-okta,Registry Key Entry Added to the System,5,598
+"Dec 1, 2026 @ 14:15:07.237",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:07.233",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:07.229",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:07.226",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:07.224",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:07.217",Wazuh-okta,Registry Key Entry Added to the System,5,598
+"Dec 1, 2026 @ 14:15:07.138",Wazuh-okta,Registry Key Entry Added to the System,5,598
+"Dec 1, 2026 @ 14:15:07.138",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:07.126",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:07.117",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:07.110",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:07.104",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:07.104",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:07.096",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:07.090",Wazuh-okta,Registry Key Entry Added to the System,5,598
+"Dec 1, 2026 @ 14:15:07.080",Wazuh-okta,Registry Key Entry Added to the System,5,598
+"Dec 1, 2026 @ 14:15:07.080",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:07.070",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:07.058",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:07.036",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:07.035",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:07.028",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:07.011",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:07.000",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:06.883",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:06.869",Wazuh-okta,Registry Key Entry Added to the System,5,598
+"Dec 1, 2026 @ 14:15:06.847",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:06.835",Wazuh-okta,Registry Key Entry Added to the System,5,598
+"Dec 1, 2026 @ 14:15:06.684",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:06.632",Wazuh-okta,Registry Key Integrity Checksum Changed,5,594
+"Dec 1, 2026 @ 14:15:06.585",Wazuh-okta,Registry Key Integrity Checksum Changed,5,594
+"Dec 1, 2026 @ 14:15:06.582",Wazuh-okta,Registry Key Integrity Checksum Changed,5,594
+"Dec 1, 2026 @ 14:15:06.581",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:06.547",Wazuh-okta,Registry Key Integrity Checksum Changed,5,594
+"Dec 1, 2026 @ 14:15:06.519",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:06.518",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:06.483",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:06.478",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:06.459",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:06.452",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:06.437",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:06.416",Wazuh-okta,Registry Key Entry Added to the System,5,598
+"Dec 1, 2026 @ 14:15:06.416",Wazuh-okta,Registry Key Entry Added to the System,5,598
+"Dec 1, 2026 @ 14:15:06.382",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:06.366",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:06.360",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:06.298",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:06.282",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:06.269",Wazuh-okta,Registry Key Entry Added to the System,5,598
+"Dec 1, 2026 @ 14:15:06.269",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:06.269",Wazuh-okta,Registry Key Entry Added to the System,5,598
+"Dec 1, 2026 @ 14:15:06.199",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:06.185",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:06.162",Wazuh-okta,Registry Key Integrity Checksum Changed,5,594
+"Dec 1, 2026 @ 14:15:06.141",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:06.130",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:06.114",Wazuh-okta,Registry Key Integrity Checksum Changed,5,594
+"Dec 1, 2026 @ 14:15:06.062",Wazuh-okta,Registry Key Integrity Checksum Changed,5,594
+"Dec 1, 2026 @ 14:15:06.015",Wazuh-okta,Registry Key Integrity Checksum Changed,5,594
+"Dec 1, 2026 @ 14:15:05.995",Wazuh-okta,Registry Key Integrity Checksum Changed,5,594
+"Dec 1, 2026 @ 14:15:05.994",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:05.980",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:05.964",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:05.961",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:05.931",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:05.920",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:05.881",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:05.861",Wazuh-okta,Registry Key Entry Added to the System,5,598
+"Dec 1, 2026 @ 14:15:05.848",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:05.833",Wazuh-okta,Registry Key Entry Added to the System,5,598
+"Dec 1, 2026 @ 14:15:05.796",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:05.764",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:05.752",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:05.727",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:05.718",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:05.704",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:05.697",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:05.667",Wazuh-okta,Registry Key Entry Added to the System,5,598
+"Dec 1, 2026 @ 14:15:05.662",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:05.660",Wazuh-okta,Registry Key Entry Added to the System,5,598
+"Dec 1, 2026 @ 14:15:05.641",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:05.626",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:05.625",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:05.595",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:05.574",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:05.523",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:05.429",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:05.412",Wazuh-okta,Registry Key Entry Added to the System,5,598
+"Dec 1, 2026 @ 14:15:05.397",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:05.388",Wazuh-okta,Registry Key Entry Added to the System,5,598
+"Dec 1, 2026 @ 14:15:05.246",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:05.227",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:05.211",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:05.206",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:05.187",Wazuh-okta,Registry Key Integrity Checksum Changed,5,594
+"Dec 1, 2026 @ 14:15:05.178",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:05.173",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:05.163",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:05.156",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:05.156",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:05.146",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:05.140",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:05.130",Wazuh-okta,Registry Key Entry Added to the System,5,598
+"Dec 1, 2026 @ 14:15:05.123",Wazuh-okta,Registry Key Entry Added to the System,5,598
+"Dec 1, 2026 @ 14:15:05.123",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:05.057",Wazuh-okta,Registry Key Integrity Checksum Changed,5,594
+"Dec 1, 2026 @ 14:15:05.032",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:04.987",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:04.964",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:04.945",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:04.944",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:04.925",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:04.911",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:04.904",Wazuh-okta,Registry Key Entry Added to the System,5,598
+"Dec 1, 2026 @ 14:15:04.894",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:04.880",Wazuh-okta,Registry Key Entry Added to the System,5,598
+"Dec 1, 2026 @ 14:15:04.852",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:04.839",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:04.832",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:04.832",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:04.828",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:04.825",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:04.822",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:04.820",Wazuh-okta,Registry Key Entry Added to the System,5,598
+"Dec 1, 2026 @ 14:15:04.814",Wazuh-okta,Registry Key Entry Added to the System,5,598
+"Dec 1, 2026 @ 14:15:04.814",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:04.810",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:04.798",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:04.790",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:04.787",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:04.747",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:04.699",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:04.617",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:04.606",Wazuh-okta,Registry Key Entry Added to the System,5,598
+"Dec 1, 2026 @ 14:15:04.596",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:04.568",Wazuh-okta,Registry Key Entry Added to the System,5,598
+"Dec 1, 2026 @ 14:15:04.410",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:04.372",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:04.355",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:04.343",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:04.343",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:04.327",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:04.327",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:04.325",Wazuh-okta,Registry Key Entry Added to the System,5,598
+"Dec 1, 2026 @ 14:15:04.291",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:04.274",Wazuh-okta,Registry Key Entry Added to the System,5,598
+"Dec 1, 2026 @ 14:15:04.260",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:04.259",Wazuh-okta,Registry Key Integrity Checksum Changed,5,594
+"Dec 1, 2026 @ 14:15:04.214",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:04.196",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:04.181",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:04.166",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:04.150",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:04.134",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:04.120",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:04.103",Wazuh-okta,Registry Key Entry Added to the System,5,598
+"Dec 1, 2026 @ 14:15:04.088",Wazuh-okta,Registry Key Entry Added to the System,5,598
+"Dec 1, 2026 @ 14:15:04.073",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:04.058",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:04.054",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:04.046",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:03.888",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:03.873",Wazuh-okta,Registry Key Entry Added to the System,5,598
+"Dec 1, 2026 @ 14:15:03.858",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:03.842",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:03.827",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:03.811",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:03.796",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:03.780",Wazuh-okta,Registry Key Entry Added to the System,5,598
+"Dec 1, 2026 @ 14:15:03.764",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:03.749",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:03.733",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:03.725",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:03.719",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:03.707",Wazuh-okta,Registry Key Entry Added to the System,5,598
+"Dec 1, 2026 @ 14:15:03.705",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:03.695",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:03.687",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:03.675",Wazuh-okta,Registry Key Entry Added to the System,5,598
+"Dec 1, 2026 @ 14:15:03.671",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:03.667",Wazuh-okta,Registry Key Entry Added to the System,5,598
+"Dec 1, 2026 @ 14:15:03.650",Wazuh-okta,Registry Key Integrity Checksum Changed,5,594
+"Dec 1, 2026 @ 14:15:03.642",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:03.636",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:03.629",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:03.617",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:03.611",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:03.597",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:03.526",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:03.520",Wazuh-okta,Registry Key Entry Added to the System,5,598
+"Dec 1, 2026 @ 14:15:03.498",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:03.491",Wazuh-okta,Registry Key Entry Added to the System,5,598
+"Dec 1, 2026 @ 14:15:03.477",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:03.450",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:03.432",Wazuh-okta,Registry Key Integrity Checksum Changed,5,594
+"Dec 1, 2026 @ 14:15:03.424",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:03.399",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:03.379",Wazuh-okta,Registry Key Integrity Checksum Changed,5,594
+"Dec 1, 2026 @ 14:15:03.367",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:03.359",Wazuh-okta,Registry Key Integrity Checksum Changed,5,594
+"Dec 1, 2026 @ 14:15:03.334",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:03.331",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:03.322",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:03.321",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:03.300",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:03.291",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:03.272",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:03.272",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:03.254",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:03.238",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:03.223",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:03.151",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:03.140",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:03.122",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:03.112",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:03.099",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:03.089",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:03.088",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:03.081",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:03.072",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:03.060",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:03.038",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:03.024",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:02.997",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:02.970",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:02.961",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:02.940",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:02.932",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:02.914",Wazuh-okta,Registry Key Integrity Checksum Changed,5,594
+"Dec 1, 2026 @ 14:15:02.896",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:02.870",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:02.842",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:02.826",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:02.803",Wazuh-okta,Registry Key Integrity Checksum Changed,5,594
+"Dec 1, 2026 @ 14:15:02.772",Wazuh-okta,Registry Key Integrity Checksum Changed,5,594
+"Dec 1, 2026 @ 14:15:02.758",Wazuh-okta,Registry Value Integrity Checksum Changed,5,750
+"Dec 1, 2026 @ 14:15:02.733",Wazuh-okta,Registry Key Integrity Checksum Changed,5,594
+"Dec 1, 2026 @ 14:15:02.726",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:02.723",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:02.689",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:02.659",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:02.630",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:02.608",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:02.607",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:02.591",Wazuh-okta,Registry Key Entry Added to the System,5,598
+"Dec 1, 2026 @ 14:15:02.577",Wazuh-okta,Registry Key Entry Added to the System,5,598
+"Dec 1, 2026 @ 14:15:02.577",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:01.822",Wazuh-okta,Registry Key Integrity Checksum Changed,5,594
+"Dec 1, 2026 @ 14:15:01.805",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:01.789",Wazuh-okta,Registry Key Entry Added to the System,5,598
+"Dec 1, 2026 @ 14:15:01.773",Wazuh-okta,Registry Value Entry Added to the System,5,752
+"Dec 1, 2026 @ 14:15:01.758",Wazuh-okta,Registry Key Integrity Checksum Changed,5,594
+"Dec 1, 2026 @ 14:15:00.602",Wazuh-okta,Registry Key Integrity Checksum Changed,5,594
+"Dec 1, 2026 @ 14:14:54.200",Wazuh-okta,Windows Workstation Logon Success,3,60118
+"Dec 1, 2026 @ 14:14:54.200",Wazuh-okta,Windows Workstation Logon Success,3,60118
+"Dec 1, 2026 @ 14:14:54.200",Wazuh-okta,Special privileges assigned to new logon.,3,67028
+"Dec 1, 2026 @ 14:14:53.665",Wazuh-okta,Non service account logged off.,3,67023
+"Dec 1, 2026 @ 14:14:53.649",Wazuh-okta,Non service account logged off.,3,67023
+"Dec 1, 2026 @ 14:14:53.556",Wazuh-okta,Non service account logged off.,3,67023
+"Dec 1, 2026 @ 14:14:53.450",Wazuh-okta,Windows User Logoff,3,60137
+"Dec 1, 2026 @ 14:14:53.387",Wazuh-okta,Special privileges assigned to new logon.,3,67028
+"Dec 1, 2026 @ 14:14:53.374",Wazuh-okta,Special privileges assigned to new logon.,3,67028
+"Dec 1, 2026 @ 14:14:53.373",Wazuh-okta,Non network or service local logon.,3,67022
+"Dec 1, 2026 @ 14:14:53.356",Wazuh-okta,Non network or service local logon.,3,67022
+"Dec 1, 2026 @ 14:14:53.325",Wazuh-okta,Non network or service local logon.,3,67022
+"Dec 1, 2026 @ 14:14:44.141",Wazuh-okta,Non service account logged off.,3,67023
+"Dec 1, 2026 @ 14:14:44.127",Wazuh-okta,Non service account logged off.,3,67023
+"Dec 1, 2026 @ 14:14:44.095",Wazuh-okta,Special privileges assigned to new logon.,3,67028
+"Dec 1, 2026 @ 14:14:44.080",Wazuh-okta,Windows Workstation Logon Success,3,60118
+"Dec 1, 2026 @ 14:14:44.064",Wazuh-okta,Windows Workstation Logon Success,3,60118
+"Dec 1, 2026 @ 14:14:27.796",Wazuh-okta,Non service account logged off.,3,67023
+"Dec 1, 2026 @ 14:14:27.796",Wazuh-okta,Non service account logged off.,3,67023
+"Dec 1, 2026 @ 14:14:27.762",Wazuh-okta,Special privileges assigned to new logon.,3,67028
+"Dec 1, 2026 @ 14:14:27.746",Wazuh-okta,Windows Workstation Logon Success,3,60118
+"Dec 1, 2026 @ 14:14:27.731",Wazuh-okta,Windows Workstation Logon Success,3,60118
+"Dec 1, 2026 @ 14:14:23.443",Wazuh-okta,Agent event queue is back to normal load.,3,205
+"Dec 1, 2026 @ 14:14:16.288",Wazuh-okta,Logon Failure - Unknown user or bad password,5,60122
+"Dec 1, 2026 @ 14:13:58.004",Wazuh-okta,Agent event queue is flooded. Check the agent configuration.,12,204
+"Dec 1, 2026 @ 14:13:50.338",Wazuh-okta,File added to the system.,5,554
+"Dec 1, 2026 @ 14:13:43.526",Wazuh-okta,Agent event queue is full. Events may be lost.,9,203
+"Dec 1, 2026 @ 14:13:42.568",Wazuh-okta,Agent event queue is 90% full.,7,202
+"Dec 1, 2026 @ 14:13:38.932",Wazuh-okta,Service startup type was changed,3,61104
+"Dec 1, 2026 @ 14:13:38.854",Wazuh-okta,Service startup type was changed,3,61104
+"Dec 1, 2026 @ 14:13:38.824",Wazuh-okta,Service startup type was changed,3,61104
+"Dec 1, 2026 @ 14:13:38.575",Wazuh-okta,Service startup type was changed,3,61104
+"Dec 1, 2026 @ 14:13:38.560",Wazuh-okta,Service startup type was changed,3,61104
+"Dec 1, 2026 @ 14:13:38.498",Wazuh-okta,Service startup type was changed,3,61104
+"Dec 1, 2026 @ 14:13:38.172",Wazuh-okta,Windows System error event,5,61102
+"Dec 1, 2026 @ 14:13:37.323",Wazuh-okta,Service startup type was changed,3,61104
+"Dec 1, 2026 @ 14:13:37.292",Wazuh-okta,Service startup type was changed,3,61104
+"Dec 1, 2026 @ 14:13:37.168",Wazuh-okta,Service startup type was changed,3,61104
+"Dec 1, 2026 @ 14:13:37.138",Wazuh-okta,Service startup type was changed,3,61104
+"Dec 1, 2026 @ 14:13:33.707",Wazuh-okta,Special privileges assigned to new logon.,3,67028
+"Dec 1, 2026 @ 14:13:33.677",Wazuh-okta,Windows Workstation Logon Success,3,60118
+"Dec 1, 2026 @ 14:13:33.663",Wazuh-okta,Windows Workstation Logon Success,3,60118
+"Dec 1, 2026 @ 14:13:33.536",Wazuh-okta,Service startup type was changed,3,61104
+"Dec 1, 2026 @ 14:13:33.509",Wazuh-okta,Service startup type was changed,3,61104
+"Dec 1, 2026 @ 14:13:33.288",Wazuh-okta,Non service account logged off.,3,67023
+"Dec 1, 2026 @ 14:13:33.258",Wazuh-okta,Non service account logged off.,3,67023
+"Dec 1, 2026 @ 14:13:33.133",Wazuh-okta,Non service account logged off.,3,67023
+"Dec 1, 2026 @ 14:13:33.087",Wazuh-okta,Service startup type was changed,3,61104
+"Dec 1, 2026 @ 14:13:32.931",Wazuh-okta,Service startup type was changed,3,61104
+"Dec 1, 2026 @ 14:13:32.777",Wazuh-okta,Service startup type was changed,3,61104
+"Dec 1, 2026 @ 14:13:32.716",Wazuh-okta,Service startup type was changed,3,61104
+"Dec 1, 2026 @ 14:13:32.498",Wazuh-okta,Service startup type was changed,3,61104
+"Dec 1, 2026 @ 14:13:32.405",Wazuh-okta,Windows User Logoff,3,60137
+"Dec 1, 2026 @ 14:13:32.312",Wazuh-okta,Special privileges assigned to new logon.,3,67028
+"Dec 1, 2026 @ 14:13:32.264",Wazuh-okta,Special privileges assigned to new logon.,3,67028
+"Dec 1, 2026 @ 14:13:32.233",Wazuh-okta,Non network or service local logon.,3,67022
+"Dec 1, 2026 @ 14:13:32.203",Wazuh-okta,Non network or service local logon.,3,67022
+"Dec 1, 2026 @ 14:13:32.189",Wazuh-okta,Windows System error event,5,61102
+"Dec 1, 2026 @ 14:13:32.110",Wazuh-okta,Non network or service local logon.,3,67022
+"Dec 1, 2026 @ 14:13:30.514",Wazuh-okta,Service startup type was changed,3,61104
+"Dec 1, 2026 @ 14:13:30.499",Wazuh-okta,Service startup type was changed,3,61104
+"Dec 1, 2026 @ 14:13:30.453",Wazuh-okta,Service startup type was changed,3,61104
+"Dec 1, 2026 @ 14:13:30.320",wazuh-server,Auditd: SELinux permission check.,3,80730
+"Dec 1, 2026 @ 14:13:30.320",wazuh-server,Auditd: SELinux permission check.,3,80730
+"Dec 1, 2026 @ 14:13:30.320",wazuh-server,Auditd: SELinux permission check.,3,80730
+"Dec 1, 2026 @ 14:13:30.320",wazuh-server,Auditd: SELinux permission check.,3,80730
+"Dec 1, 2026 @ 14:13:30.213",Wazuh-okta,Service startup type was changed,3,61104
+"Dec 1, 2026 @ 14:13:30.128",Wazuh-okta,Service startup type was changed,3,61104
+"Dec 1, 2026 @ 14:13:29.864",Wazuh-okta,Windows System error event,5,61102
+"Dec 1, 2026 @ 14:13:29.523",Wazuh-okta,File deleted.,7,553
+"Dec 1, 2026 @ 14:13:29.508",Wazuh-okta,File added to the system.,5,554
+"Dec 1, 2026 @ 14:13:29.492",Wazuh-okta,Software protection service scheduled successfully.,3,60642
+"Dec 1, 2026 @ 14:13:29.445",Wazuh-okta,Software protection service scheduled successfully.,3,60642
+"Dec 1, 2026 @ 14:13:29.414",Wazuh-okta,Software protection service scheduled successfully.,3,60642
+"Dec 1, 2026 @ 14:13:29.367",Wazuh-okta,Software protection service scheduled successfully.,3,60642
+"Dec 1, 2026 @ 14:13:29.336",Wazuh-okta,Software protection service scheduled successfully.,3,60642
+"Dec 1, 2026 @ 14:13:29.259",Wazuh-okta,Software protection service scheduled successfully.,3,60642
+"Dec 1, 2026 @ 14:13:29.134",Wazuh-okta,SessionEnv was unavailable to handle a notification event.,5,60775
+"Dec 1, 2026 @ 14:13:29.118",Wazuh-okta,Windows application error event.,9,60602
+"Dec 1, 2026 @ 14:13:29.072",Wazuh-okta,SessionEnv was unavailable to handle a critical notification event.,7,60776
+"Dec 1, 2026 @ 14:13:28.967",Wazuh-okta,SessionEnv was unavailable to handle a notification event.,5,60775
+"Dec 1, 2026 @ 14:13:28.949",Wazuh-okta,WSearch was unavailable to handle a notification event.,5,60775
+"Dec 1, 2026 @ 14:13:28.887",Wazuh-okta,Software protection service scheduled successfully.,3,60642
+"Dec 1, 2026 @ 14:13:28.857",Wazuh-okta,The VSS service is shutting down due to idle timeout.,5,60702
+"Dec 1, 2026 @ 14:13:28.825",Wazuh-okta,Software protection service scheduled successfully.,3,60642
+"Dec 1, 2026 @ 14:13:28.779",Wazuh-okta,Software protection service scheduled successfully.,3,60642
+"Dec 1, 2026 @ 14:13:28.717",Wazuh-okta,Summary event of the report's signatures.,4,60608
+"Dec 1, 2026 @ 14:13:28.704",Wazuh-okta,Summary event of the report's signatures.,4,60608
+"Dec 1, 2026 @ 14:13:28.686",Wazuh-okta,Summary event of the report's signatures.,4,60608
+"Dec 1, 2026 @ 14:13:28.671",Wazuh-okta,Software protection service scheduled successfully.,3,60642
+"Dec 1, 2026 @ 14:13:28.577",Wazuh-okta,Software protection service scheduled successfully.,3,60642
+"Dec 1, 2026 @ 14:13:28.469",Wazuh-okta,"Application installed Microsoft Power BI Desktop (x64), 2.160.1151.0, 1033, 0, Microsoft Corporation.",3,60612
+"Dec 1, 2026 @ 14:13:28.454",Wazuh-okta,Application installed Product: Microsoft Power BI Desktop (x64) -- Installation completed successfully..,3,60612
+"Dec 1, 2026 @ 14:13:28.377",Wazuh-okta,The VSS service is shutting down due to idle timeout.,5,60702
+"Dec 1, 2026 @ 14:13:28.362",Wazuh-okta,Summary event of the report's signatures.,4,60608
+"Dec 1, 2026 @ 14:13:28.348",Wazuh-okta,Summary event of the report's signatures.,4,60608
+"Dec 1, 2026 @ 14:13:28.330",Wazuh-okta,Software protection service scheduled successfully.,3,60642
+"Dec 1, 2026 @ 14:13:28.222",Wazuh-okta,Windows installer began an installation process.,3,60610
+"Dec 1, 2026 @ 14:13:28.145",Wazuh-okta,Restore point successfully created.,3,60718
+"Dec 1, 2026 @ 14:13:28.114",Wazuh-okta,Software protection service scheduled successfully.,3,60642
+"Dec 1, 2026 @ 14:13:28.084",Wazuh-okta,Software protection service scheduled successfully.,3,60642
+"Dec 1, 2026 @ 14:13:28.078",wazuh-server,Wazuh server started.,3,502
+"Dec 1, 2026 @ 14:13:27.866",Wazuh-okta,SessionEnv was unavailable to handle a notification event.,5,60775
+"Dec 1, 2026 @ 14:13:27.820",Wazuh-okta,SessionEnv was unavailable to handle a critical notification event.,7,60776
+"Dec 1, 2026 @ 14:13:27.729",Wazuh-okta,SessionEnv was unavailable to handle a notification event.,5,60775
+"Dec 1, 2026 @ 14:13:27.713",Wazuh-okta,WSearch was unavailable to handle a notification event.,5,60775
+"Dec 1, 2026 @ 14:13:26.861",Wazuh-okta,Windows Defender: Antimalware platform feature configuration changed,5,62154
+"Dec 1, 2026 @ 14:13:26.819",Wazuh-okta,Windows Defender: Antimalware platform is running and in a healthy state,3,62128
+"Dec 1, 2026 @ 14:13:26.786",Wazuh-okta,Windows Defender: Antimalware platform feature configuration changed,5,62154
+"Dec 1, 2026 @ 14:13:26.785",Wazuh-okta,Windows Defender: Antimalware platform feature configuration changed,5,62154
+"Dec 1, 2026 @ 14:13:26.785",Wazuh-okta,Windows Defender: Antimalware platform feature configuration changed,5,62154
+"Dec 1, 2026 @ 14:13:26.740",Wazuh-okta,Windows Defender: Antimalware platform feature configuration changed,5,62154
+"Dec 1, 2026 @ 14:13:26.740",Wazuh-okta,Windows Defender: Antimalware platform feature configuration changed,5,62154
+"Dec 1, 2026 @ 14:13:26.739",Wazuh-okta,Windows Defender: Antimalware platform feature configuration changed,5,62154
+"Dec 1, 2026 @ 14:13:26.693",Wazuh-okta,Windows Defender: Antimalware platform feature configuration changed,5,62154
+"Dec 1, 2026 @ 14:13:26.693",Wazuh-okta,Windows Defender: Antimalware platform feature configuration changed,5,62154
+"Dec 1, 2026 @ 14:13:26.663",Wazuh-okta,Windows Defender: Antimalware platform feature configuration changed,5,62154
+"Dec 1, 2026 @ 14:13:26.647",Wazuh-okta,Windows Defender: Antimalware platform feature configuration changed,5,62154
+"Dec 1, 2026 @ 14:13:26.647",Wazuh-okta,Windows Defender: Antimalware platform feature configuration changed,5,62154
+"Dec 1, 2026 @ 14:13:26.647",Wazuh-okta,Windows Defender: Antimalware platform feature configuration changed,5,62154
+"Dec 1, 2026 @ 14:13:26.641",Wazuh-okta,Windows Defender: Antimalware definitions updated successfully,3,62130
+"Dec 1, 2026 @ 14:13:26.641",Wazuh-okta,Windows Defender: Antimalware definitions updated successfully,3,62130
+"Dec 1, 2026 @ 14:13:26.636",Wazuh-okta,Windows Defender: Antimalware platform feature configuration changed,5,62154
+"Dec 1, 2026 @ 14:13:26.636",Wazuh-okta,Windows Defender: Antimalware platform is running and in a healthy state,3,62128
+"Dec 1, 2026 @ 14:13:26.628",Wazuh-okta,Windows Defender: Antimalware scan finished,3,62108
+"Dec 1, 2026 @ 14:13:26.627",Wazuh-okta,Windows Defender: Antimalware engine used Dynamic Signature Service to get additional definitions,3,62138
+"Dec 1, 2026 @ 14:13:26.622",Wazuh-okta,Windows Defender: Antimalware engine used Dynamic Signature Service to get additional definitions,3,62138
+"Dec 1, 2026 @ 14:13:26.622",Wazuh-okta,Windows Defender: Antimalware platform feature configuration changed,5,62154
+"Dec 1, 2026 @ 14:13:26.618",Wazuh-okta,Windows Defender: Antimalware engine used Dynamic Signature Service to get additional definitions,3,62138
+"Dec 1, 2026 @ 14:13:26.618",Wazuh-okta,Windows Defender: Antimalware platform feature configuration changed,5,62154
+"Dec 1, 2026 @ 14:13:26.613",Wazuh-okta,Windows Defender: Antimalware engine used Dynamic Signature Service to get additional definitions,3,62138
+"Dec 1, 2026 @ 14:13:26.613",Wazuh-okta,Windows Defender: Antimalware engine used Dynamic Signature Service to get additional definitions,3,62138
+"Dec 1, 2026 @ 14:13:26.608",Wazuh-okta,Windows Defender: Antimalware platform feature configuration changed,5,62154
+"Dec 1, 2026 @ 14:13:26.608",Wazuh-okta,Windows Defender: Antimalware platform feature configuration changed,5,62154
+"Dec 1, 2026 @ 14:13:26.608",Wazuh-okta,Windows Defender: Antimalware engine used Dynamic Signature Service to get additional definitions,3,62138
+"Dec 1, 2026 @ 14:13:26.602",Wazuh-okta,Windows Defender: Antimalware platform feature configuration changed,5,62154
+"Dec 1, 2026 @ 14:13:26.602",Wazuh-okta,Windows Defender: Antimalware platform feature configuration changed,5,62154
+"Dec 1, 2026 @ 14:13:26.602",Wazuh-okta,Windows Defender: Antimalware platform feature configuration changed,5,62154
+"Dec 1, 2026 @ 14:13:26.597",Wazuh-okta,Windows Defender: Antimalware platform feature configuration changed,5,62154
+"Dec 1, 2026 @ 14:13:26.597",Wazuh-okta,Windows Defender: Antimalware engine used Dynamic Signature Service to get additional definitions,3,62138
+"Dec 1, 2026 @ 14:13:26.591",Wazuh-okta,Windows Defender: Antimalware platform feature configuration changed,5,62154
+"Dec 1, 2026 @ 14:13:26.591",Wazuh-okta,Windows Defender: Antimalware platform feature configuration changed,5,62154
+"Dec 1, 2026 @ 14:13:26.591",Wazuh-okta,Windows Defender: Antimalware platform feature configuration changed,5,62154
+"Dec 1, 2026 @ 14:13:26.586",Wazuh-okta,Windows Defender: Antimalware platform feature configuration changed,5,62154
+"Dec 1, 2026 @ 14:13:26.586",Wazuh-okta,Windows Defender: Antimalware platform feature configuration changed,5,62154
+"Dec 1, 2026 @ 14:13:26.586",Wazuh-okta,Windows Defender: Antimalware platform feature configuration changed,5,62154
+"Dec 1, 2026 @ 14:13:26.580",Wazuh-okta,Windows Defender: Antimalware scan started,3,62107
+"Dec 1, 2026 @ 14:13:26.580",Wazuh-okta,Windows Defender: Antimalware platform feature configuration changed,5,62154
+"Dec 1, 2026 @ 14:13:26.576",Wazuh-okta,Windows Defender: Antimalware platform feature configuration changed,5,62154
+"Dec 1, 2026 @ 14:13:26.571",Wazuh-okta,Windows Defender: Antimalware platform feature configuration changed,5,62154
+"Dec 1, 2026 @ 14:13:26.571",Wazuh-okta,Windows Defender: Antimalware platform is running and in a healthy state,3,62128
+"Dec 1, 2026 @ 14:13:26.571",Wazuh-okta,Windows Defender: Antimalware platform feature configuration changed,5,62154
+"Dec 1, 2026 @ 14:13:26.564",Wazuh-okta,Windows Defender: Antimalware platform feature configuration changed,5,62154
+"Dec 1, 2026 @ 14:13:26.564",Wazuh-okta,Windows Defender: Antimalware platform feature configuration changed,5,62154
+"Dec 1, 2026 @ 14:13:26.563",Wazuh-okta,Windows Defender: Antimalware platform feature configuration changed,5,62154
+"Dec 1, 2026 @ 14:13:26.559",Wazuh-okta,Windows Defender: Antimalware platform feature configuration changed,5,62154
+"Dec 1, 2026 @ 14:13:26.559",Wazuh-okta,Windows Defender: Antimalware platform feature configuration changed,5,62154
+"Dec 1, 2026 @ 14:13:26.558",Wazuh-okta,Windows Defender: Antimalware platform feature configuration changed,5,62154
+"Dec 1, 2026 @ 14:13:26.552",Wazuh-okta,Windows Defender: Antimalware definitions updated successfully,3,62130
+"Dec 1, 2026 @ 14:13:26.552",Wazuh-okta,Windows Defender: Antimalware definitions updated successfully,3,62130
+"Dec 1, 2026 @ 14:13:24.735",wazuh-server,PAM: Login session opened.,3,5501
+"Dec 1, 2026 @ 14:13:24.735",wazuh-server,PAM: Login session opened.,3,5501
+"Dec 1, 2026 @ 14:13:24.318",wazuh-server,Auditd: SELinux permission check.,3,80730
+"Dec 1, 2026 @ 14:13:20.391",wazuh-server,Listened ports status (netstat) changed (new port opened or closed).,7,533
